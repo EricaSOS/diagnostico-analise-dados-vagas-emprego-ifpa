@@ -20,8 +20,8 @@ OBS: Para a pesquisa e extração de dados, cada estudante ficou responsável po
 - **Microsoft Power BI** → desenvolvimento dos dashboards.  
 
 ## 🖼️ Resultados
-Aqui estão alguns exemplos dos dashboards gerados (prints ou PDF):  
-
+Aqui estão alguns exemplos dos dashboards gerados (PDF):  
+[![Prévia Dashboard](images-dashboards/Cap 01.jpg)](https://github.com/EricaSOS/diagnostico-analise-dados-vagas-emprego-ifpa/blob/main/Projeto-Gerencia-Projetos-TI.pdf)
 
 ## 👩‍💻 Competências Desenvolvidas
 - Análise e visualização de dados.  
