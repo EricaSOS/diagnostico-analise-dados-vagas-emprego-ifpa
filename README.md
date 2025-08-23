@@ -21,7 +21,7 @@ OBS: Para a pesquisa e extração de dados, cada estudante ficou responsável po
 
 ## 🖼️ Resultados
 Aqui estão alguns exemplos dos dashboards gerados (PDF):  
-[![Prévia Dashboard](images-dashboards/Cap 01.JPG)](https://github.com/EricaSOS/diagnostico-analise-dados-vagas-emprego-ifpa/raw/main/Projeto-Gerencia-Projetos-TI.pdf)
+[![Prévia Dashboard](images-dashboards/Cap01.JPG)](https://github.com/EricaSOS/diagnostico-analise-dados-vagas-emprego-ifpa/raw/main/Projeto-Gerencia-Projetos-TI.pdf)
 
 ## 👩‍💻 Competências Desenvolvidas
 - Análise e visualização de dados.  
